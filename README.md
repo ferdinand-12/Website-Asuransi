@@ -1,42 +1,54 @@
-Deskripsi Proyek
-Proyek ini adalah website marketplace untuk produk asuransi. Website ini memungkinkan pengguna untuk menjelajahi berbagai pilihan asuransi, mendaftar, masuk, dan membeli polis.
+🛒 Marketplace Asuransi
 
+Marketplace Asuransi adalah proyek front-end untuk platform marketplace asuransi yang dibuat untuk memenuhi tugas mata kuliah Pemrograman Front End Semester Ganjil 2025/2026.
 
-Fitur Utama
+Proyek ini dikembangkan dari nol tanpa menggunakan framework atau library, dengan fokus pada penerapan HTML, CSS, dan JavaScript murni.
 
-Autentikasi Pengguna: Pengguna dapat mendaftar dengan email, kata sandi, nama lengkap, dan nomor ponsel. Mereka juga dapat 
+🚀 Fitur Utama
+🔑 Autentikasi Pengguna
 
-masuk menggunakan email dan kata sandi yang telah didaftarkan. Proses 
+Login:
 
-login dan sign up disimulasikan menggunakan Javascript, dengan validasi input dan pesan umpan balik.
+Memerlukan email dan kata sandi.
 
+Validasi format email.
 
+Memastikan semua field terisi.
 
-Penjelajahan Produk: Halaman Beranda menampilkan berbagai produk asuransi, seperti asuransi kesehatan, mobil, dan jiwa. Memilih produk akan mengarahkan pengguna ke halaman detail produk.
+Sign Up:
 
+Validasi ketat untuk memastikan semua data terisi.
 
+Email harus valid.
 
+Kata sandi minimal 8 karakter dan sesuai dengan konfirmasi.
 
-Detail Produk: Setiap produk asuransi memiliki halaman Detail Produk tersendiri yang menampilkan informasi lengkap dan tombol "Beli".
+Nama lengkap dan nomor ponsel sesuai format yang benar.
 
+📦 Halaman Produk
 
-Pembelian Asuransi: Website ini menyediakan pembelian tiga jenis asuransi:
+Home: Menampilkan berbagai produk asuransi (kesehatan, mobil, dan jiwa).
 
+Detail Produk: Menyediakan informasi detail setiap produk asuransi.
 
-Asuransi Mobil: Pengguna memasukkan data mobil dan pemiliknya. Premi tahunan dihitung berdasarkan usia dan harga mobil.
+💰 Perhitungan Premi
 
+Halaman khusus untuk pembelian asuransi Mobil, Kesehatan, dan Jiwa.
 
+Setiap halaman meminta informasi spesifik dari pengguna.
 
-Asuransi Kesehatan: Pengguna memasukkan informasi pribadi dan riwayat kesehatan. Premi tahunan dihitung berdasarkan premi dasar, usia, dan faktor kesehatan.
+Premi asuransi dihitung otomatis berdasarkan data yang dimasukkan.
 
+🛒 Alur Pembelian
 
+Pengguna mengisi data pembelian.
 
-Asuransi Jiwa: Pengguna memasukkan nama, tanggal lahir, dan besaran tanggungan. Premi bulanan dihitung berdasarkan usia dan besaran tanggungan.
+Melanjutkan ke halaman Checkout untuk melihat total premi.
 
+Memilih metode pembayaran.
 
+Setelah simulasi pembayaran berhasil, pengguna diarahkan ke halaman Histori Pembelian.
 
+📜 Histori Pembelian
 
-
-Riwayat Pembelian: Halaman Checkout menampilkan premi dan opsi pembayaran. Setelah pembayaran berhasil disimulasikan, pengguna akan diarahkan ke halaman 
-
-Riwayat Pembelian, yang berisi daftar pembelian yang sudah dilakukan, termasuk nama produk, tanggal, harga, dan status pembayaran.
+Menampilkan riwayat transaksi dan status pembayaran
